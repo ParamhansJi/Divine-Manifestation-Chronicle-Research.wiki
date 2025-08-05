@@ -1,3 +1,5 @@
+# Guidelines for Editorial Board 
+
 Excellent! You’ve created a dedicated GitHub repository for your research work. This is a brilliant strategic move that provides several key advantages:
 
 ## **🚀 Strategic Benefits of Your GitHub Repository**
