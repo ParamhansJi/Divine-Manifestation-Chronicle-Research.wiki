@@ -1,4 +1,4 @@
-# The Divine Manifestation Chronicle Research. 
+# The Divine Manifestation Chronicle Document. 
 
 *Out of the story of the Eternal, these are some of my recollection recordings that are of contemporary relevance, enhanced by some research work and physical confirmations.*
 
